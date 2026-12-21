@@ -44,4 +44,4 @@ Dr. Eric Vero is a SSHRC Doctoral Fellow (2020-2024) studying disability and fan
 ORCID: <https://orcid.org/0009-0009-9497-153X> |
 Instagram: [@eaverowrites](https://www.instagram.com/eaverowrites/) |
 Zotero: [eavero7](https://www.zotero.org/eavero7/library) |
-Email: <eavero@uwaterloo.ca>
+Email: <eavero@uwaterloo.ca> 
