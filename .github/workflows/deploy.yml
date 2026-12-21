@@ -7,34 +7,53 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
+# Publish one version at a time
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout 🛎️
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Ruby 💎
+      - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.2'
           bundler-cache: true
 
-      - name: Setup Pages ⚙️
+      - name: Setup Pages
         uses: actions/configure-pages@v4
 
-      - name: Build with Jekyll 🔨
+      - name: Build with Jekyll
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
 
-      - name: Upload artifact 📤
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
-      - name: Deploy to GitHub Pages 🚀
-        id: deployment
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: first_try
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # GitHub sometimes can't find a freshly uploaded site, so wait and retry
+      - name: Wait before retrying
+        if: steps.first_try.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (second try)
+        if: steps.first_try.outcome == 'failure'
         uses: actions/deploy-pages@v4
