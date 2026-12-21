@@ -8,6 +8,9 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "Blog"
+    url: /blog/ 
+
   - title: "Academic Publications"
     url: /academic/
 
@@ -23,8 +26,7 @@ main:
   - title: "CV"
     url: /assets/pdf/Vero_CV_Dec_2026.pdf
   
-  - title: "Blog"
-    url: /blog/
+
   # - title: "CV"
   #   url: /cv-json/
 
