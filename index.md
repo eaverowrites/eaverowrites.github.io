@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: Eric Vero, PhD
 permalink: /
 subtitle: Research Consultant | Web Archiving | Disability & Inclusion | Internet Archive Guide
 social: true
@@ -27,6 +27,17 @@ latest_posts:
 Dr. Eric Vero is a SSHRC Doctoral Fellow (2020-2024) studying disability and fandom through a digital lens. He publishes non-fiction about the Mad and queer experience under the name E. A. Vero. His dissertation, ([Freaking Fans: An Oral History of Disability in Fan Spaces](https://uwspace.uwaterloo.ca/items/20200081-69ba-4a2e-9e3b-78ae0e988880/)), explored how disabled fans fight ableism through sharing and shaping stories. It is currently a book project under peer review with McGill-Queen's University Press. 
 
 ***
+
+## Latest from the blog
+
+{% for post in site.posts limit:3 %}
+### [{{ post.title }}]({{ post.url | relative_url }})
+*{{ post.date | date: "%B %-d, %Y" }}*
+
+{{ post.description }}
+{% endfor %}
+
+[See all posts](/blog/)
 
 ORCID: <https://orcid.org/0009-0009-9497-153X> |
 Instagram: [@eaverowrites](https://www.instagram.com/eaverowrites/) |
