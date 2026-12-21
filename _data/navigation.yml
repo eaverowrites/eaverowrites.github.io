@@ -17,12 +17,14 @@ main:
   - title: "Presentations"
     url: /presentations/ 
 
-  - title: "Blog Posts"
-    url: https://supertheorycraft.wordpress.com/
+  #- title: "Blog Posts"
+   # url: https://supertheorycraft.wordpress.com/
     
   - title: "CV"
     url: /assets/pdf/Vero_CV_Dec_2026.pdf
-    
+  
+  - title: "Blog"
+    url: /blog/
   # - title: "CV"
   #   url: /cv-json/
 
