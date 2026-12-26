@@ -2,16 +2,16 @@
 layout: post
 title: "Using Google Alerts To Start a Web Archive"
 date: 2026-12-26
-description: "How a simple Google Alert grew into a 170 GB archive."
+description: "How a Google Alert can be the first step."
 ---
-##Introduction
+## Introduction
 In my [previous post](https://eaverowrites.com/2026/12/21/intro.html), I explained how Google Alerts can deliver search results straight to your inbox. Think of this is a simple web crawl of hyperlinks on a specific topic that you can then feed into web archiving software, like [webrecorder](https://webrecorder.net/archivewebpage/) or [ArchiveBox](https://archivebox.io/).  Importing your Google Alert emails into these programs takes a few steps, so check future blog posts for rundowns on how to do that!
 
 For now, let's talk about how you can utilize Google Alerts to provide a steady flow of search results for your research.
 
 To be clear, Google Alerts does not save a website to your computer. Think of this as a first step in creating a list for future archiving. You need a To-Do list before you can tackle a large project like archiving the web. A web archivist should have a manifest for _what_ to archive. This is an excellent first step in that direction!
 
-##Why Google Alerts
+## Why Google Alerts
 Typically, web archivists utilize sophisticated programs to crawl the web. However, they're not the most accessible. What happens if you have a topic you want to start preserving but don't have the training to use web crawling software?
 
 That's the exact position I found myself in 2020 during the Covid-19 pandemic. I wanted to preserve mental health resources and news, but was way too inexperienced with Python programming. I wasn't sure what exactly I would do with my list of hyperlinks yet, but Google Alerts offered me an accessible way to start collecting them. 
@@ -20,7 +20,7 @@ After my PhD, I had the skills to finally start archiving them. It's not ideal f
 
 After all, an exported list of a long running Google Alert is actually useful for future researchers to see how the average user interacted with Google during a period of time.
 
-##Setting Up Google Alerts
+## Setting Up Google Alerts
 First, you'll need an email address. In my experience, having a Google account makes the experience more seamless, but you can set up a Google Alert for any email address. Set up a Google account [here](accounts.google.com) if you wish. 
 
 ![A screenshot of the Google Alerts page. There is a search bar for the user's search terms. The word "possum" is in the search bar. Below, there are various options for the user to define the criteria of their search, such as language, and frequency of the alerts. Beneath these options, are the most recent and relevant hyperlinks for the specified search criteria.](/assets/img/2026-12-24-google-alerts-possum.png)
@@ -31,7 +31,7 @@ The default options listed underneath are a good place to start. But here are a 
 
 Input your email address, and click "Create Alert." And you're good to go! Your first Google Alert will arrive in your mailbox soon. 
 
-##Receiving Google Alert emails
+## Receiving Google Alert emails
 Your Google Alert results will show up in your inbox like this:
 
 ![A screenshot of a Google Alerts email containing links to news and resources concerning Covid-19 and mental health.](/assets/img/2026-12-24-alerts-inbox.png)
